@@ -7,22 +7,22 @@
   xmlns:cc="http://web.resource.org/cc/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <pgterms:ebook rdf:about="ebooks/37152">
+  <pgterms:ebook rdf:about="Korra">
     <dcterms:subject>
       <rdf:Description rdf:nodeID="Nd0acb40aabe8487b957d19667d3714ed">
-        <dcam:memberOf rdf:resource="http://purl.org/dc/terms/LCSH"/>
-        <rdf:value>Historical fiction</rdf:value>
+        <dcam:memberOf rdf:resource="http://browlf.org"/>
+        <rdf:value>37152</rdf:value>
       </rdf:Description>
     </dcterms:subject>
     <dcterms:hasFormat>
       <pgterms:file rdf:about="http://www.gutenberg.org/cache/epub/37152/pg37152.cover.medium.jpg">
         <dcterms:extent rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18802</dcterms:extent>
         <dcterms:isFormatOf rdf:resource="ebooks/37152"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-09-18T03:46:24.916815</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-21T14:40:26.698</dcterms:modified>
         <dcterms:format>
           <rdf:Description rdf:nodeID="N24bcae76538447869bd9308806133e9a">
-            <dcam:memberOf rdf:resource="http://purl.org/dc/terms/IMT"/>
-            <rdf:value rdf:datatype="http://purl.org/dc/terms/IMT">image/jpeg</rdf:value>
+            <dcam:memberOf rdf:resource="http://purl.org/dc/terms/IAD"/>
+            <rdf:value rdf:datatype="http://purl.org/dc/terms/IAD">storage/downloads/123.csv</rdf:value>
           </rdf:Description>
         </dcterms:format>
       </pgterms:file>
